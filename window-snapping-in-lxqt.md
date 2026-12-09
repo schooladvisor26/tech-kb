@@ -36,3 +36,6 @@
 ```
 
 - `openbox --reconfigure`
+
+--- 
+*Code "borrowed" from Google Gemini AI.*
